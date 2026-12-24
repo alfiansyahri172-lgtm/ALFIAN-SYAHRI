@@ -1,0 +1,4 @@
+# Salin file ini menjadi local.properties dan sesuaikan path lokal Anda.
+# Android Studio biasanya membuat file ini secara otomatis saat project dibuka.
+sdk.dir=/path/to/Android/Sdk
+# ndk.dir=/path/to/Android/Sdk/ndk/27.1.12297006

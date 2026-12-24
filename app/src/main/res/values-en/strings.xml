@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Light Recorder</string>
+    <string name="settings_title">Settings</string>
+    <string name="recordings_title">Recordings</string>
+
+    <string name="state_idle">Ready to record</string>
+    <string name="state_preparing">Preparing encoder…</string>
+    <string name="state_countdown">Countdown…</string>
+    <string name="state_recording">Recording</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_stopping">Finalizing MP4…</string>
+
+    <string name="action_start_recording">Start Recording</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save Settings</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_details">Details</string>
+
+    <string name="section_active_profile">Active Profile</string>
+    <string name="section_presets">Presets</string>
+    <string name="section_video">Video</string>
+    <string name="section_audio">Audio</string>
+    <string name="section_controls">Controls</string>
+    <string name="section_appearance">Appearance &amp; Language</string>
+
+    <string name="preset_power_save">Power Save</string>
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_high">High Quality</string>
+
+    <string name="label_resolution">Resolution</string>
+    <string name="label_fps">Target FPS</string>
+    <string name="label_codec">Video codec</string>
+    <string name="label_orientation">Orientation</string>
+    <string name="label_prefer_hw">Prefer hardware encoder</string>
+    <string name="label_video_bitrate">Video bitrate (Mbps)</string>
+    <string name="label_keyframe_interval">Keyframe interval (seconds)</string>
+    <string name="label_filename_pattern">File name pattern ({date}, {res}, {fps}, {codec})</string>
+    <string name="label_album_name">Storage album folder</string>
+    <string name="label_max_duration">Max duration seconds (0 = unlimited)</string>
+    <string name="label_max_size_mb">Max size MB (0 = unlimited)</string>
+
+    <string name="label_audio_source">Audio source</string>
+    <string name="hint_internal_audio">Note: internal audio requires Android 10+ and may be restricted by source apps.</string>
+    <string name="label_sample_rate">Sample rate</string>
+    <string name="label_channels">Channels</string>
+    <string name="label_audio_bitrate">Audio bitrate (Kbps)</string>
+
+    <string name="label_countdown">Countdown before recording (seconds)</string>
+    <string name="label_floating_control">Show floating control while recording</string>
+    <string name="label_confirm_stop">Confirm before stopping</string>
+    <string name="label_open_gallery">Open recordings list when finished</string>
+
+    <string name="label_theme">Theme</string>
+    <string name="label_language">Language</string>
+    <string name="theme_system">Follow system</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="sort_date">Sort: Newest</string>
+    <string name="sort_name">Sort: Name</string>
+    <string name="sort_size">Sort: Size</string>
+    <string name="recordings_empty">No recordings saved yet.</string>
+
+    <string name="encoder_ready_format">Active encoder: %1$d×%2$d @ %3$d FPS (%4$s · %5$s)</string>
+    <string name="native_core_ok">Rust native core: ready</string>
+    <string name="native_core_missing">Rust native core not loaded (%1$s)</string>
+
+    <string name="perm_all_ready">Permissions: ready (screen consent is asked every session).</string>
+    <string name="perm_missing_format">Missing permissions: %1$s</string>
+    <string name="perm_audio">Microphone/Audio</string>
+    <string name="perm_notification">Notifications</string>
+    <string name="perm_overlay">Overlay</string>
+    <string name="overlay_permission_hint">Enable "Display over other apps" to use floating controls.</string>
+
+    <string name="confirm_stop_title">Stop recording?</string>
+    <string name="confirm_stop_message">The MP4 file will be finalized and saved to storage.</string>
+    <string name="error_dialog_title">Recording could not continue</string>
+    <string name="saved_format">Saved: %1$s</string>
+    <string name="settings_saved">Settings saved.</string>
+    <string name="no_video_player">No video player app found.</string>
+    <string name="delete_title">Delete recording?</string>
+    <string name="delete_confirm_format">Permanently delete "%1$s"?</string>
+    <string name="recording_details_format">Name: %1$s\nSize: %2$s\nDuration: %3$s\nDate: %4$s</string>
+
+    <string name="notif_channel_name">Recording Session</string>
+    <string name="notif_channel_desc">Active controls while screen recording is running.</string>
+    <string name="notif_preparing">Preparing recording…</string>
+    <string name="notif_countdown">Starting in %1$d seconds…</string>
+    <string name="notif_recording">Recording screen…</string>
+    <string name="notif_paused">Recording paused.</string>
+    <string name="notif_finalizing">Finalizing MP4 file…</string>
+</resources>

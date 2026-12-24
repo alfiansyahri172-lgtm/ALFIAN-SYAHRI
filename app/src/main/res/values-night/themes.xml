@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UltraLightRecorder" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/accent_primary_dark</item>
+    </style>
+</resources>

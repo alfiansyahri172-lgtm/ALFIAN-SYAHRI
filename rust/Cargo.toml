@@ -1,0 +1,22 @@
+[package]
+name = "ultralight_core"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Core native state machine, config validation, pause-clock sync, filename sanitizer, and zero-alloc PCM16 mixer for Ultra Light Recorder."
+
+[lib]
+name = "ultralight_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = { version = "0.21", default-features = false }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
+# panic = "unwind" diperlukan agar catch_unwind pada batas JNI dapat menangkap panic
+# tanpa mematikan proses Android secara tiba-tiba.
+panic = "unwind"

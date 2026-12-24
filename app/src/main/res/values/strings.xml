@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Light Recorder</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="recordings_title">Rekaman</string>
+
+    <string name="state_idle">Siap merekam</string>
+    <string name="state_preparing">Menyiapkan encoder…</string>
+    <string name="state_countdown">Hitung mundur…</string>
+    <string name="state_recording">Sedang merekam</string>
+    <string name="state_paused">Dijeda</string>
+    <string name="state_stopping">Menyimpan file MP4…</string>
+
+    <string name="action_start_recording">Mulai Rekam</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_resume">Lanjut</string>
+    <string name="action_stop">Berhenti</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan Pengaturan</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_details">Detail</string>
+
+    <string name="section_active_profile">Profil Aktif</string>
+    <string name="section_presets">Preset</string>
+    <string name="section_video">Video</string>
+    <string name="section_audio">Audio</string>
+    <string name="section_controls">Kontrol</string>
+    <string name="section_appearance">Tampilan &amp; Bahasa</string>
+
+    <string name="preset_power_save">Hemat Daya</string>
+    <string name="preset_balanced">Seimbang</string>
+    <string name="preset_high">Kualitas Tinggi</string>
+
+    <string name="label_resolution">Resolusi</string>
+    <string name="label_fps">Target FPS</string>
+    <string name="label_codec">Codec video</string>
+    <string name="label_orientation">Orientasi</string>
+    <string name="label_prefer_hw">Utamakan encoder hardware</string>
+    <string name="label_video_bitrate">Bitrate video (Mbps)</string>
+    <string name="label_keyframe_interval">Interval keyframe (detik)</string>
+    <string name="label_filename_pattern">Pola nama file ({date}, {res}, {fps}, {codec})</string>
+    <string name="label_album_name">Folder/Album penyimpanan</string>
+    <string name="label_max_duration">Batas durasi detik (0 = tanpa batas)</string>
+    <string name="label_max_size_mb">Batas ukuran MB (0 = tanpa batas)</string>
+
+    <string name="label_audio_source">Sumber audio</string>
+    <string name="hint_internal_audio">Catatan: audio internal memerlukan Android 10+ dan dapat dibatasi oleh aplikasi sumber.</string>
+    <string name="label_sample_rate">Sample rate</string>
+    <string name="label_channels">Channel</string>
+    <string name="label_audio_bitrate">Bitrate audio (Kbps)</string>
+
+    <string name="label_countdown">Countdown sebelum merekam (detik)</string>
+    <string name="label_floating_control">Tampilkan tombol melayang saat merekam</string>
+    <string name="label_confirm_stop">Konfirmasi sebelum berhenti</string>
+    <string name="label_open_gallery">Buka daftar rekaman setelah selesai</string>
+
+    <string name="label_theme">Tema</string>
+    <string name="label_language">Bahasa</string>
+    <string name="theme_system">Ikuti sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+
+    <string name="sort_date">Urutkan: Terbaru</string>
+    <string name="sort_name">Urutkan: Nama</string>
+    <string name="sort_size">Urutkan: Ukuran</string>
+    <string name="recordings_empty">Belum ada rekaman tersimpan.</string>
+
+    <string name="encoder_ready_format">Encoder aktif: %1$d×%2$d @ %3$d FPS (%4$s · %5$s)</string>
+    <string name="native_core_ok">Rust native core: siap</string>
+    <string name="native_core_missing">Rust native core tidak termuat (%1$s)</string>
+
+    <string name="perm_all_ready">Izin: lengkap (persetujuan layar diminta setiap sesi).</string>
+    <string name="perm_missing_format">Izin belum aktif: %1$s</string>
+    <string name="perm_audio">Mikrofon/Audio</string>
+    <string name="perm_notification">Notifikasi</string>
+    <string name="perm_overlay">Overlay</string>
+    <string name="overlay_permission_hint">Aktifkan izin "Tampilkan di atas aplikasi lain" jika ingin memakai tombol melayang.</string>
+
+    <string name="confirm_stop_title">Hentikan rekaman?</string>
+    <string name="confirm_stop_message">File MP4 akan segera difinalisasi dan disimpan ke perangkat.</string>
+    <string name="error_dialog_title">Rekaman tidak dapat dilanjutkan</string>
+    <string name="saved_format">Tersimpan: %1$s</string>
+    <string name="settings_saved">Pengaturan disimpan.</string>
+    <string name="no_video_player">Tidak ada aplikasi pemutar video.</string>
+    <string name="delete_title">Hapus rekaman?</string>
+    <string name="delete_confirm_format">Hapus permanen "%1$s"?</string>
+    <string name="recording_details_format">Nama: %1$s\nUkuran: %2$s\nDurasi: %3$s\nTanggal: %4$s</string>
+
+    <string name="notif_channel_name">Sesi Perekaman</string>
+    <string name="notif_channel_desc">Kontrol aktif selama perekaman layar berlangsung.</string>
+    <string name="notif_preparing">Menyiapkan perekaman…</string>
+    <string name="notif_countdown">Mulai dalam %1$d detik…</string>
+    <string name="notif_recording">Sedang merekam layar…</string>
+    <string name="notif_paused">Perekaman dijeda.</string>
+    <string name="notif_finalizing">Memfinalisasi file MP4…</string>
+</resources>
