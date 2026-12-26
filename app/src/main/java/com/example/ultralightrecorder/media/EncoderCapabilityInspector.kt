@@ -63,10 +63,10 @@ object EncoderCapabilityInspector {
         val caps = findBestEncoderCapabilities(list, codec.mimeType, preferHardware = true) ?: return result
         val videoCaps = caps.second.videoCapabilities ?: return result
         val (w, h) = alignToEven(width, height)
-        if (videoCaps.isSizeAndRateSupported(w, h, 90.0)) {
+        if (videoCaps.areSizeAndRateSupported(w, h, 90.0)) {
             result += FpsOption.FPS_90
         }
-        if (videoCaps.isSizeAndRateSupported(w, h, 120.0)) {
+        if (videoCaps.areSizeAndRateSupported(w, h, 120.0)) {
             result += FpsOption.FPS_120
         }
         return result
@@ -112,7 +112,7 @@ object EncoderCapabilityInspector {
         val alignedW = alignDown(targetWidth, wAlign).coerceAtLeast(160)
         val alignedH = alignDown(targetHeight, hAlign).coerceAtLeast(160)
 
-        val supported = videoCaps.isSizeAndRateSupported(alignedW, alignedH, targetFps.toDouble())
+        val supported = videoCaps.areSizeAndRateSupported(alignedW, alignedH, targetFps.toDouble())
         if (!supported) {
             // Untuk mode Auto, kita cari profil terdekat yang benar-benar didukung.
             if (config.resolution == ResolutionOption.AUTO || config.fps == FpsOption.AUTO) {
@@ -216,7 +216,7 @@ object EncoderCapabilityInspector {
             val rawH = if (isLandscape) shortSide else longSide
             val w = alignDown(rawW, wAlign).coerceAtLeast(160)
             val h = alignDown(rawH, hAlign).coerceAtLeast(160)
-            if (videoCaps.isSizeAndRateSupported(w, h, fps.toDouble())) {
+            if (videoCaps.areSizeAndRateSupported(w, h, fps.toDouble())) {
                 return Triple(w, h, fps)
             }
         }
